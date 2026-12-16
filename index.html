@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Store Checker: find any wine at the shops you buy from</title>
+<meta name="description" content="Highlight any wine name and see which wine shops have it in stock, and for how much. A Chrome extension by Poppy Ventures LLC.">
+<meta property="og:title" content="Wine Store Checker">
+<meta property="og:description" content="Highlight any wine name and see which wine shops have it in stock, and for how much.">
+<meta property="og:image" content="img/icon128.png">
+<link rel="icon" href="img/icon128.png">
+<style>
+  :root { --bg:#faf7f4; --card:#fff; --text:#2b2320; --muted:#5f544d; --accent:#7b1e3a; --border:#e6ded6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--text); background:var(--bg); }
+  a { color:var(--accent); }
+  header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding-top:28px; }
+  header img { width:44px; height:44px; }
+  header .brand { font-weight:700; font-size:20px; }
+  .hero { padding:40px 0 24px; }
+  h1 { font-size: clamp(28px, 5vw, 42px); line-height:1.15; margin:0 0 12px; }
+  .lede { font-size:19px; color:var(--muted); max-width:640px; margin:0 0 20px; }
+  .status { display:inline-block; background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px 14px; font-size:15px; }
+  figure { margin:28px 0; }
+  figure img { width:100%; height:auto; border-radius:10px; border:1px solid var(--border); box-shadow:0 4px 20px rgba(0,0,0,.06); }
+  figcaption { font-size:14px; color:var(--muted); margin-top:6px; }
+  h2 { font-size:24px; margin:40px 0 12px; }
+  .steps { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:16px; padding:0; list-style:none; counter-reset:s; }
+  .steps li { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; counter-increment:s; }
+  .steps li::before { content: counter(s); display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; margin-bottom:8px; }
+  ul.features li { margin-bottom:8px; }
+  .price { background:var(--card); border:2px solid var(--accent); border-radius:12px; padding:20px; max-width:520px; }
+  .price .amount { font-size:32px; font-weight:800; color:var(--accent); }
+  footer { border-top:1px solid var(--border); margin-top:48px; padding-top:20px; padding-bottom:40px; font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <img src="img/icon128.png" alt="" width="44" height="44">
+  <span class="brand">Wine Store Checker</span>
+</header>
+<main>
+  <section class="hero">
+    <h1>Find any wine at the shops you buy from.</h1>
+    <p class="lede">Highlight any wine name and see which wine shops have it in stock, and for how much.</p>
+    <p class="status">A Chrome extension. Coming to the Chrome Web Store; in private beta now.</p>
+  </section>
+
+  <figure>
+    <img src="img/highlight.png" alt="A wine newsletter in Chrome with a producer name highlighted. The Wine Store Checker side panel shows matching bottles and prices from several wine shops." width="1280" height="800">
+    <figcaption>Highlight or right-click a producer on any page. Results from your shops appear in Chrome's side panel.</figcaption>
+  </figure>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Pick your shops.</b> Choose from wine shops across the US, or add the one you use by its website. A ZIP code is optional and only sorts nearby shops first.</li>
+    <li><b>Search from any page.</b> Right-click a wine or producer name and choose "Search wine stores," or turn on search as you highlight.</li>
+    <li><b>Compare and buy.</b> See verified matches, stock and prices side by side, then buy straight from the shop's own website.</li>
+  </ol>
+
+  <h2>What you get</h2>
+  <ul class="features">
+    <li><b>Verified matches only.</b> Every result is checked against the name you searched.</li>
+    <li><b>Price comparison.</b> The same bottle and vintage at two or more shops, cheapest first.</li>
+    <li><b>Any shop in the US.</b> Shops on Shopify, Lightspeed, WooCommerce and BigCommerce are searched automatically. Others get a one-click link to their own search.</li>
+    <li><b>PDF wine lists, a watchlist,</b> and optional AI suggestions with your own Anthropic API key.</li>
+  </ul>
+
+  <figure>
+    <img src="img/shops.png" alt="The shop picker, listing wine shops sorted by distance from a ZIP code, with a field to add a shop by its website." width="1280" height="800">
+    <figcaption>Pick shops anywhere, or put the ones near you first.</figcaption>
+  </figure>
+
+  <h2>Price</h2>
+  <div class="price">
+    <div class="amount">$15 once</div>
+    <p>Your first 5 searches are free. After that, a one-time $15 payment at checkout unlocks Wine Store Checker for good. No subscription, and nothing is charged later.</p>
+    <p>Payments are processed by Stripe through ExtensionPay. You can restore your purchase on another computer with the email you paid with.</p>
+    <p>If it doesn't work for you, email us within 14 days of buying for a full refund, no questions asked.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>Your searches go straight from your browser to the shops you picked. Your settings, shops and history stay on your computer. No analytics, and your data is never sold or shared. <a href="privacy.html">Read the privacy policy</a>.</p>
+
+  <h2>Wine shops</h2>
+  <p>Wine Store Checker is free for shops and never charges for placement. Results stay neutral. If you run a wine shop and want to be listed or searchable, get in touch.</p>
+</main>
+<footer>
+  <p>Wine Store Checker is made by Poppy Ventures LLC, 60 Hawthorn Drive, Edison, New Jersey 08820.</p>
+  <p>Contact: <a href="mailto:jcho729@gmail.com">jcho729@gmail.com</a> · <a href="privacy.html">Privacy policy</a></p>
+  <p>Not affiliated with any wine shop listed. Shop names belong to their owners.</p>
+</footer>
+</body>
+</html>

@@ -21,7 +21,9 @@
   .hero { padding:40px 0 24px; }
   h1 { font-size: clamp(28px, 5vw, 42px); line-height:1.15; margin:0 0 12px; }
   .lede { font-size:19px; color:var(--muted); max-width:640px; margin:0 0 20px; }
-  .status { display:inline-block; background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px 14px; font-size:15px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; border-radius:8px; padding:12px 22px; font-size:17px; font-weight:700; text-decoration:none; }
+  .cta:hover, .cta:focus-visible { background:#5f1630; }
+  .note { font-size:15px; color:var(--muted); margin:0; }
   figure { margin:28px 0; }
   figure img { width:100%; height:auto; border-radius:10px; border:1px solid var(--border); box-shadow:0 4px 20px rgba(0,0,0,.06); }
   figcaption { font-size:14px; color:var(--muted); margin-top:6px; }
@@ -44,7 +46,8 @@
   <section class="hero">
     <h1>Find any wine at the shops you buy from.</h1>
     <p class="lede">Highlight any wine name and see which wine shops have it in stock, and for how much.</p>
-    <p class="status">A Chrome extension. Coming to the Chrome Web Store; in private beta now.</p>
+    <p><a class="cta" href="https://chromewebstore.google.com/detail/wine-store-checker/hfodjiobcfdlepbmjlbojeachbmcjnpd">Add to Chrome</a></p>
+    <p class="note">For Chrome on a computer. 5 free searches, then $15 once.</p>
   </section>
 
   <figure>
